@@ -26,7 +26,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1>Todo List</h1>
+      <h1>Todo App List</h1>
       <input
         value={input}
         onChange={(e) => setInput(e.target.value)}
