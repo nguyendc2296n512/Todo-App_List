@@ -25,10 +25,7 @@ function App() {
     setTasks(newTasks);
   };
 
-  // Chia nhỏ công việc thành nhiều commit rõ ràng:
-  // Commit 1: Chuyển TodoList component sang functional + useState
-  // Commit 2: Chuyển TodoItem sang functional + useEffect cho localStorage
-  // Commit 3: Thay tất cả lifecycle methods bằng Hooks tương ứng
+  // add lib or context here
 
   return (
     <div className="App">
