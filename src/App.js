@@ -32,7 +32,7 @@ function App() {
         onChange={(e) => setInput(e.target.value)}
         placeholder="Add new task"
       />
-      <button onClick={addTask}>Add</button>
+      <button onClick={addTask}>Add Task</button>
       <ul>
         {tasks.map((task, index) => (
           <li key={index} style={{ textDecoration: task.completed ? 'line-through' : 'none' }}>
@@ -40,8 +40,8 @@ function App() {
             <table>
               <tr>
                 <th>{task.text}</th>
-                <th><button className='mr-20' onClick={() => toggleComplete(index)}>Complete</button></th>
-                <th><button onClick={() => deleteTask(index)}>Delete</button></th>
+                <th><button className='mr-20' onClick={() => toggleComplete(index)}>Complete Task</button></th>
+                <th><button onClick={() => deleteTask(index)}>Delete Task</button></th>
               </tr>
             </table>
           </li>
