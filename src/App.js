@@ -33,10 +33,12 @@ function App() {
       <input
         value={input}
         onChange={(e) => setInput(e.target.value)}
-        placeholder="Add new task"
+        placeholder="Add new task here!..."
       />
       <button onClick={addTask}>Add</button>
-      <ul>
+      <ul style={{
+        border: "1px solid black"
+      }}>
         {tasks.map((task, index) => (
           <li key={index} style={{ textDecoration: task.completed ? 'line-through' : 'none' }}>
             
