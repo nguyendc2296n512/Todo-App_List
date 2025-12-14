@@ -25,6 +25,9 @@ function App() {
     setTasks(newTasks);
   };
 
+  // add function here or edit another code here
+  // function abc ();
+
   return (
     <div className="App">
       <h1>Todo App List</h1>
