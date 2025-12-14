@@ -20,7 +20,8 @@ function App() {
 
   const deleteTask = (index) => {
     const newTasks = [...tasks];
-    newTasks.splice(index, 1);
+    // newTasks.splice(index, 1);
+    newTasks = todos.filter(todo => todo.id !== idToDelete);
     setTasks(newTasks);
   };
 
